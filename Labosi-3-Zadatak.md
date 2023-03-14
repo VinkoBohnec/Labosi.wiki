@@ -1,6 +1,7 @@
 
 
 | Identifikator    |   |
+| ---------------- | - |
 | Zahtjev          |   |
 | Način provjere   |   |
 | Prioritet        |   |
