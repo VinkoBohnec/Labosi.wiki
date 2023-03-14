@@ -1,5 +1,5 @@
 
-| Identifikator    |   |
+| Identifikator    | FZ-Ograničavanje pristupa |
 | ---------------- | - |
 | Zahtjev          |   |
 | Način provjere   |   |
